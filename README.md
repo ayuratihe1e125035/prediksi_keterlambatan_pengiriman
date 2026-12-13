@@ -9,7 +9,7 @@ Pengiriman barang di Sulawesi Tenggara melibatkan kombinasi jalur darat dan laut
 - Prediksi risiko keterlambatan (Tepat Waktu vs Terlambat) berbasis data historis tervalidasi (204 baris data bersih).
 - Optimasi rute UCS dengan bobot tiap ruas dihitung menggunakan rumus:
 
-Bobot UCS = Jam Dasar x (1 + \alpha x P(Terlambat)
+Bobot UCS = Jam Dasar x (1 + $\alpha$ x P(Terlambat))
 
 di mana $\alpha$ adalah faktor penalti risiko keterlambatan yang dapat diatur pengguna.
 
@@ -26,11 +26,13 @@ di mana $\alpha$ adalah faktor penalti risiko keterlambatan yang dapat diatur pe
 ## 3. Cara Menjalankan di Komputer Lokal
 1. Pastikan Python sudah terpasang dan letakkan app_gradio.py serta Dataset Belum Diolah.csv dalam satu folder yang sama.
 2. Buka Command Prompt di folder proyek, lalu pasang library yang dibutuhkan:
+   
    pip install gradio pandas scikit-learn matplotlib
+   
    *(Jika pip belum dikenali di Windows, gunakan python -m pip install gradio pandas scikit-learn matplotlib atau py -m pip install gradio pandas scikit-learn matplotlib)*
-3. Jalankan aplikasi:
+4. Jalankan aplikasi:
    python app_gradio.py
-4. Buka tautan lokal yang muncul di browser, biasanya:
+5. Buka tautan lokal yang muncul di browser, biasanya:
    http://127.0.0.1:7860
 
 ---
