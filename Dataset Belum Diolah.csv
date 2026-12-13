@@ -1,0 +1,205 @@
+Timestamp,Wilayah Asal Pengiriman,Wilayah Tujuan Pengiriman,Jalur Utama yang Dilalui,Jenis Barang yang Dikirim,Kondisi Cuaca saat Pengiriman,Periode Waktu Pengiriman,Perkiraan Estimasi Waktu Normal (dalam hari),Status Kedatangan Barang
+29/11/2026 2:06:19,Kendari,Kolaka Timur,Darat,Paket Umum,Cerah,Hari Kerja,2,Tepat Waktu
+29/11/2026 6:07:02,Kendari,Buton / Bau Bau,Keduanya,Makanan,Hujan Ringan,Hari Kerja,3,Tepat Waktu
+29/11/2026 6:34:47,Kolaka,Kendari,Darat,Elektronik,Hujan Lebat,Akhir Pekan,2,Terlambat
+29/11/2026 7:02:16,Kendari,Muna,Keduanya,Paket Umum,Cerah,Hari Kerja,3,Tepat Waktu
+29/11/2026 7:20:55,Kendari,Kolaka Timur,Darat,Paket Umum,Hujan Lebat,Hari Kerja,2,Terlambat
+29/11/2026 8:47:46,Kendari,Wakatobi,Keduanya,Elektronik,Hujan Lebat,Akhir Pekan,4,Terlambat
+29/11/2026 9:13:20,Kendari,Kolaka,Darat,Elektronik,Hujan Lebat,Akhir Pekan,2,Terlambat
+29/11/2026 11:18:28,Kendari,Konawe Selatan,Darat,Makanan,Cerah,Hari Kerja,1,Tepat Waktu
+29/11/2026 12:11:19,Kolaka,Kolaka Timur,Darat,Barang Berat,Hujan Ringan,Hari Kerja,2,Terlambat
+29/11/2026 13:05:20,Konawe,Kendari,Darat,Paket Umum,Hujan Lebat,Hari Libur,2,Terlambat
+29/11/2026 15:38:56,Kendari,Konawe,Darat,Paket Umum,Cerah,Hari Kerja,2,Tepat Waktu
+29/11/2026 15:51:00,Konawe Selatan,Kolaka,Darat,Elektronik,Hujan Lebat,Hari Kerja,3,Terlambat
+29/11/2026 19:18:32,Kolaka Timur,Kendari,Darat,Paket Umum,Hujan Ringan,Akhir Pekan,2,Terlambat
+29/11/2026 19:48:18,Kolaka,Konawe Selatan,Darat,Makanan,Cerah,Hari Kerja,3,Tepat Waktu
+29/11/2026 22:06:40,Konawe,Kolaka Timur,Darat,Barang Berat,Hujan Lebat,Hari Libur,3,Terlambat
+29/11/2026 22:18:18,Kendari,Kolaka,Darat,Paket Umum,Hujan Lebat,Hari Kerja,3,Tepat Waktu
+30/11/2026 1:33:57,Konawe Selatan,Kendari,Darat,Makanan,Hujan Ringan,Akhir Pekan,2,Terlambat
+30/11/2026 2:17:00,Kendari,Kolaka Timur,Darat,Paket Umum,Cerah,Hari Kerja,2,Tepat Waktu
+30/11/2026 8:25:58,Kolaka Timur,Konawe,Darat,Barang Berat,Hujan Lebat,Hari Kerja,3,Terlambat
+30/11/2026 9:23:01,Kendari,Konawe Selatan,Darat,Elektronik,Hujan Lebat,Hari Libur,2,Terlambat
+30/11/2026 10:00:58,Konawe,Kolaka,Darat,Paket Umum,Cerah,Hari Kerja,3,Tepat Waktu
+30/11/2026 11:50:12,Kolaka,Kendari,Darat,Makanan,Hujan Lebat,Akhir Pekan,2,Terlambat
+30/11/2026 11:57:01,Konawe Selatan,Kolaka Timur,Darat,Paket Umum,Hujan Ringan,Hari Kerja,3,Terlambat
+30/11/2026 12:19:15,Kendari,Kolaka,Darat,Elektronik,Cerah,Hari Kerja,2,Tepat Waktu
+30/11/2026 14:33:55,Kolaka Timur,Konawe Selatan,Darat,Barang Berat,Hujan Lebat,Hari Libur,3,Terlambat
+30/11/2026 15:49:31,Kolaka,Konawe,Darat,Paket Umum,Hujan Lebat,Hari Kerja,3,Terlambat
+30/11/2026 15:49:37,Kendari,Kolaka Timur,Darat,Makanan,Hujan Ringan,Akhir Pekan,2,Terlambat
+30/11/2026 16:49:58,Konawe Selatan,Konawe,Darat,Paket Umum,Cerah,Hari Kerja,2,Tepat Waktu
+30/11/2026 20:15:22,Konawe,Kolaka,Darat,Elektronik,Hujan Lebat,Hari Kerja,3,Terlambat
+30/11/2026 21:41:48,Kolaka Timur,Kendari,Darat,Barang Berat,Hujan Lebat,Hari Libur,2,Terlambat
+01/12/2026 9:34:30,Kendari,Konawe Selatan,Darat,Paket Umum,Cerah,Hari Kerja,1,Tepat Waktu
+01/12/2026 10:22:27,Kolaka,Kolaka Timur,Darat,Makanan,Hujan Lebat,Akhir Pekan,2,Terlambat
+01/12/2026 12:14:58,Konawe,Konawe Selatan,Darat,Paket Umum,Hujan Ringan,Hari Kerja,2,Terlambat
+01/12/2026 12:27:40,Kolaka Timur,Kolaka,Darat,Elektronik,Cerah,Hari Kerja,2,Tepat Waktu
+01/12/2026 12:46:56,Konawe Selatan,Kolaka,Darat,Barang Berat,Hujan Ringan,Akhir Pekan,3,Terlambat
+01/12/2026 12:58:25,Kendari,Konawe Selatan,Darat,Makanan,Cerah,Hari Kerja,1,Tepat Waktu
+01/12/2026 14:04:11,Kolaka Timur,Kolaka,Darat,Paket Umum,Hujan Lebat,Akhir Pekan,2,Terlambat
+01/12/2026 16:06:42,Konawe,Kendari,Darat,Elektronik,Cerah,Hari Kerja,1,Tepat Waktu
+01/12/2026 16:40:35,Kendari,Kolaka,Darat,Barang Berat,Hujan Ringan,Hari Kerja,3,Tepat Waktu
+01/12/2026 18:10:27,Konawe Selatan,Kolaka Timur,Darat,Paket Umum,Hujan Lebat,Hari Libur,3,Terlambat
+01/12/2026 19:07:22,Kolaka,Konawe,Darat,Makanan,Cerah,Hari Kerja,3,Tepat Waktu
+01/12/2026 21:36:10,Konawe,Konawe Selatan,Darat,Paket Umum,Hujan Lebat,Hari Kerja,2,Terlambat
+01/12/2026 21:51:46,Kolaka Timur,Kendari,Darat,Barang Berat,Cerah,Hari Libur,3,Tepat Waktu
+01/12/2026 23:15:00,Kendari,Kolaka Timur,Darat,Paket Umum,Hujan Ringan,Hari Kerja,2,Tepat Waktu
+02/12/2026 8:34:11,Konawe Selatan,Kolaka,Darat,Paket Umum,Hujan Lebat,Hari Kerja,3,Terlambat
+02/12/2026 9:07:08,Kolaka,Kendari,Darat,Paket Umum,Cerah,Hari Kerja,2,Tepat Waktu
+02/12/2026 9:52:34,Kendari,Konawe Selatan,Darat,Makanan,Hujan Ringan,Akhir Pekan,1,Terlambat
+02/12/2026 10:12:31,Kendari,Konawe,Darat,Barang Berat,Cerah,Hari Kerja,2,Tepat Waktu
+02/12/2026 10:18:01,Kolaka Timur,Konawe,Darat,Elektronik,Hujan Lebat,Hari Kerja,3,Terlambat
+02/12/2026 11:02:19,Konawe,Kolaka Timur,Darat,Paket Umum,Cerah,Hari Libur,3,Tepat Waktu
+02/12/2026 13:18:50,Kolaka,Kolaka Timur,Darat,Makanan,Hujan Ringan,Hari Kerja,2,Tepat Waktu
+02/12/2026 15:52:17,Kendari,Kolaka Timur,Darat,Paket Umum,Hujan Lebat,Akhir Pekan,2,Terlambat
+02/12/2026 15:55:44,Kendari,Kolaka,Darat,Elektronik,Cerah,Hari Kerja,3,Tepat Waktu
+02/12/2026 18:46:39,Kolaka Timur,Konawe,Darat,Barang Berat,Hujan Lebat,Hari Kerja,2,Terlambat
+02/12/2026 19:35:26,Kolaka Timur,Kendari,Darat,Paket Umum,Hujan Ringan,Hari Kerja,2,Tepat Waktu
+02/12/2026 20:09:45,Kendari,Kolaka,Darat,Paket Umum,Hujan Lebat,Hari Kerja,2,Terlambat
+02/12/2026 20:17:40,Kolaka Timur,Bombana,Darat,Makanan,Cerah,Hari Kerja,3,Tepat Waktu
+02/12/2026 23:55:47,Konawe,Kendari,Darat,Elektronik,Hujan Ringan,Hari Libur,1,Terlambat
+03/12/2026 6:21:15,Kolaka,Konawe Selatan,Darat,Barang Berat,Hujan Lebat,Hari Kerja,3,Terlambat
+03/12/2026 8:39:49,Kolaka,Kendari,Darat,Paket Umum,Cerah,Hari Libur,2,Tepat Waktu
+03/12/2026 13:39:18,Kendari,Konawe,Darat,Makanan,Hujan Ringan,Hari Kerja,2,Tepat Waktu
+03/12/2026 13:48:10,Kolaka Timur,Kolaka,Darat,Elektronik,Hujan Lebat,Akhir Pekan,2,Terlambat
+03/12/2026 14:50:38,Kolaka Timur,Konawe,Darat,Paket Umum,Cerah,Hari Kerja,3,Tepat Waktu
+03/12/2026 15:23:15,Konawe Selatan,Kendari,Darat,Barang Berat,Hujan Lebat,Hari Libur,2,Terlambat
+03/12/2026 16:19:14,Kolaka,Konawe Selatan,Darat,Paket Umum,Hujan Ringan,Hari Kerja,3,Tepat Waktu
+03/12/2026 17:03:17,Kendari,Kolaka Timur,Darat,Makanan,Hujan Lebat,Akhir Pekan,2,Terlambat
+03/12/2026 17:21:33,Konawe Selatan,Konawe,Darat,Elektronik,Hujan Ringan,Hari Libur,2,Terlambat
+03/12/2026 18:06:48,Kolaka Timur,Kendari,Darat,Barang Berat,Hujan Lebat,Hari Kerja,2,Terlambat
+03/12/2026 19:25:41,Kolaka,Konawe Selatan,Darat,Paket Umum,Cerah,Hari Libur,2,Terlambat
+03/12/2026 21:04:19,Kendari,Konawe Selatan,Darat,Makanan,Hujan Ringan,Hari Kerja,1,Terlambat
+03/12/2026 21:50:40,Konawe,Kolaka Timur,Darat,Elektronik,Cerah,Akhir Pekan,3,Tepat Waktu
+03/12/2026 22:31:00,Kolaka,Konawe Selatan,Darat,Paket Umum,Hujan Lebat,Hari Kerja,3,Terlambat
+04/12/2026 0:32:40,Kolaka Timur,Kendari,Darat,Barang Berat,Hujan Ringan,Hari Libur,3,Terlambat
+04/12/2026 6:22:04,Kolaka,Kendari,Darat,Paket Umum,Hujan Lebat,Hari Kerja,2,Terlambat
+04/12/2026 7:11:24,Kendari,Kolaka Timur,Darat,Elektronik,Cerah,Hari Kerja,2,Tepat Waktu
+04/12/2026 7:59:57,Kolaka,Konawe,Darat,Paket Umum,Hujan Lebat,Akhir Pekan,2,Terlambat
+04/12/2026 8:44:41,Kendari,Konawe Selatan,Darat,Makanan,Hujan Ringan,Akhir Pekan,1,Terlambat
+04/12/2026 9:07:21,Konawe,Kolaka,Darat,Barang Berat,Hujan Lebat,Hari Libur,3,Terlambat
+04/12/2026 10:02:37,Kolaka Timur,Konawe Selatan,Darat,Paket Umum,Cerah,Hari Kerja,3,Tepat Waktu
+04/12/2026 10:36:10,Kendari,Kolaka,Darat,Makanan,Hujan Ringan,Hari Libur,2,Terlambat
+04/12/2026 12:38:43,Kolaka,Kolaka Timur,Darat,Elektronik,Hujan Lebat,Hari Kerja,2,Terlambat
+04/12/2026 17:23:03,Konawe Selatan,Kolaka Timur,Darat,Paket Umum,Hujan Ringan,Hari Kerja,3,Terlambat
+04/12/2026 19:22:14,Kendari,Konawe,Darat,Barang Berat,Cerah,Hari Libur,2,Tepat Waktu
+04/12/2026 20:40:34,Kolaka Timur,Kendari,Darat,Paket Umum,Hujan Lebat,Akhir Pekan,2,Terlambat
+04/12/2026 21:45:16,Kolaka Timur,Kolaka,Darat,Paket Umum,Cerah,Akhir Pekan,4,Tepat Waktu
+04/12/2026 22:47:00,Kendari,Kolaka Timur,Darat,Paket Umum,Hujan Ringan,Hari Libur,2,Terlambat
+05/12/2026 7:20:55,Kendari,Kolaka,Darat,Makanan,Cerah,Akhir Pekan,1,Terlambat
+05/12/2026 7:58:10,Konawe,Kolaka Timur,Darat,Makanan,Hujan Lebat,Akhir Pekan,3,Terlambat
+05/12/2026 9:46:34,Kolaka,Kendari,Darat,Barang Berat,Cerah,Hari Libur,3,Terlambat
+05/12/2026 10:02:20,Kendari,Konawe Selatan,Darat,Makanan,Hujan Lebat,Hari Kerja,2,Terlambat
+05/12/2026 10:25:45,Kolaka Timur,Konawe,Darat,Elektronik,Cerah,Hari Kerja,3,Tepat Waktu
+05/12/2026 10:27:31,Kolaka Timur,Kendari,Darat,Paket Umum,Hujan Ringan,Hari Kerja,2,Tepat Waktu
+05/12/2026 12:56:37,Konawe,Konawe Selatan,Darat,Makanan,Cerah,Akhir Pekan,3,Tepat Waktu
+05/12/2026 15:37:05,Kolaka,Kolaka Timur,Darat,Paket Umum,Hujan Ringan,Hari Kerja,2,Terlambat
+05/12/2026 17:26:23,Kendari,Konawe,Darat,Paket Umum,Cerah,Akhir Pekan,1,Tepat Waktu
+05/12/2026 19:18:23,Kolaka,Kolaka Timur,Darat,Elektronik,Hujan Ringan,Hari Libur,2,Terlambat
+05/12/2026 19:56:54,Kendari,Kolaka,Darat,Makanan,Hujan Ringan,Akhir Pekan,2,Terlambat
+05/12/2026 22:13:44,Konawe Selatan,Kendari,Darat,Makanan,Cerah,Akhir Pekan,1,Tepat Waktu
+05/12/2026 22:51:32,Kolaka Timur,Kendari,Darat,Paket Umum,Cerah,Hari Libur,3,Tepat Waktu
+05/12/2026 23:20:58,Kendari,Kolaka Timur,Darat,Barang Berat,Hujan Ringan,Akhir Pekan,2,Terlambat
+06/12/2026 7:01:09,Kolaka,Kendari,Darat,Paket Umum,Cerah,Hari Kerja,2,Tepat Waktu
+06/12/2026 9:59:54,Kendari,Konawe Selatan,Darat,Makanan,Hujan Lebat,Hari Libur,1,Terlambat
+06/12/2026 10:26:29,Konawe Selatan,Kolaka,Darat,Barang Berat,Hujan Ringan,Akhir Pekan,4,Tepat Waktu
+06/12/2026 10:47:05,Kolaka Timur,Konawe,Darat,Paket Umum,Hujan Lebat,Hari Kerja,3,Terlambat
+06/12/2026 11:48:52,Kolaka Timur,Kolaka,Darat,Paket Umum,Cerah,Hari Kerja,2,Tepat Waktu
+06/12/2026 12:20:08,Kendari,Konawe Selatan,Darat,Elektronik,Hujan Ringan,Hari Libur,3,Terlambat
+06/12/2026 12:36:21,Kendari,Konawe,Darat,Barang Berat,Hujan Ringan,Akhir Pekan,2,Terlambat
+06/12/2026 13:33:05,Kolaka,Konawe,Darat,Makanan,Cerah,Akhir Pekan,4,Tepat Waktu
+06/12/2026 13:54:21,Kolaka,Konawe Selatan,Darat,Paket Umum,Hujan Ringan,Hari Kerja,3,Tepat Waktu
+06/12/2026 13:58:38,Kolaka Timur,Konawe,Darat,Paket Umum,Hujan Ringan,Akhir Pekan,2,Terlambat
+06/12/2026 14:03:43,Kolaka Timur,Konawe Selatan,Darat,Paket Umum,Cerah,Hari Libur,1,Terlambat
+06/12/2026 14:57:09,Kendari,Kolaka,Darat,Elektronik,Hujan Lebat,Akhir Pekan,3,Terlambat
+06/12/2026 15:05:42,Konawe,Konawe Selatan,Darat,Makanan,Cerah,Akhir Pekan,2,Tepat Waktu
+06/12/2026 16:01:54,Kolaka,Kendari,Darat,Elektronik,Hujan Ringan,Hari Kerja,3,Tepat Waktu
+06/12/2026 16:04:12,Kendari,Kolaka,Darat,Paket Umum,Hujan Ringan,Akhir Pekan,3,Terlambat
+06/12/2026 16:09:46,Kolaka Timur,Konawe,Darat,Makanan,Hujan Lebat,Hari Kerja,3,Terlambat
+06/12/2026 17:58:36,Konawe Selatan,Kendari,Darat,Paket Umum,Hujan Ringan,Akhir Pekan,2,Tepat Waktu
+06/12/2026 18:01:14,Konawe,Kolaka Timur,Darat,Makanan,Hujan Ringan,Hari Libur,2,Terlambat
+06/12/2026 18:32:18,Kolaka,Kolaka Timur,Darat,Elektronik,Hujan Ringan,Akhir Pekan,1,Terlambat
+06/12/2026 19:18:40,Kendari,Kolaka Timur,Darat,Barang Berat,Hujan Ringan,Hari Kerja,3,Terlambat
+06/12/2026 19:22:26,Kolaka Timur,Kolaka,Darat,Paket Umum,Cerah,Hari Kerja,2,Tepat Waktu
+06/12/2026 20:15:08,Konawe,Kendari,Darat,Makanan,Hujan Ringan,Hari Libur,1,Terlambat
+06/12/2026 20:19:19,Kendari,Kolaka,Darat,Elektronik,Hujan Ringan,Akhir Pekan,3,Terlambat
+06/12/2026 21:38:03,Kendari,Kolaka Timur,Darat,Paket Umum,Cerah,Akhir Pekan,4,Tepat Waktu
+06/12/2026 21:53:36,Kolaka Timur,Konawe Selatan,Darat,Paket Umum,Cerah,Hari Kerja,2,Tepat Waktu
+06/12/2026 22:23:30,Kolaka Timur,Kendari,Darat,Makanan,Hujan Ringan,Hari Kerja,2,Terlambat
+07/12/2026 0:10:33,Konawe,Kolaka,Darat,Barang Berat,Cerah,Akhir Pekan,3,Tepat Waktu
+07/12/2026 6:47:28,Konawe Selatan,Konawe,Darat,Makanan,Cerah,Hari Kerja,1,Terlambat
+07/12/2026 7:18:47,Konawe Utara,Kolaka Timur,Darat,Barang Berat,Hujan Ringan,Hari Kerja,2,Terlambat
+07/12/2026 8:40:14,Kendari,Konawe,Darat,Elektronik,Hujan Lebat,Akhir Pekan,2,Terlambat
+07/12/2026 8:42:49,Kendari,Kolaka Timur,Darat,Paket Umum,Cerah,Hari Libur,3,Tepat Waktu
+07/12/2026 8:58:57,Konawe,Konawe Selatan,Darat,Makanan,Cerah,Hari Kerja,1,Tepat Waktu
+07/12/2026 9:57:30,Konawe Selatan,Kolaka Timur,Darat,Elektronik,Hujan Ringan,Akhir Pekan,1,Terlambat
+07/12/2026 11:12:20,Kolaka,Kendari,Darat,Paket Umum,Hujan Ringan,Hari Kerja,4,Tepat Waktu
+07/12/2026 11:50:08,Konawe,Kendari,Darat,Makanan,Hujan Ringan,Akhir Pekan,2,Terlambat
+07/12/2026 12:08:51,Kolaka Timur,Konawe,Darat,Paket Umum,Cerah,Akhir Pekan,4,Tepat Waktu
+07/12/2026 12:30:40,Kendari,Kolaka,Darat,Barang Berat,Hujan Ringan,Hari Kerja,3,Terlambat
+07/12/2026 12:39:32,Konawe Selatan,Kendari,Darat,Makanan,Cerah,Hari Kerja,1,Tepat Waktu
+07/12/2026 14:04:02,Kolaka,Kolaka Timur,Darat,Elektronik,Hujan Lebat,Hari Libur,3,Terlambat
+07/12/2026 15:28:19,Konawe,Kolaka Timur,Darat,Makanan,Cerah,Akhir Pekan,3,Terlambat
+07/12/2026 16:08:24,Kolaka Timur,Konawe Selatan,Darat,Paket Umum,Hujan Ringan,Hari Kerja,2,Tepat Waktu
+07/12/2026 16:58:51,Kendari,Konawe Selatan,Darat,Barang Berat,Cerah,Akhir Pekan,2,Terlambat
+07/12/2026 17:11:39,Konawe Selatan,Kolaka,Darat,Makanan,Hujan Ringan,Hari Kerja,3,Tepat Waktu
+07/12/2026 17:32:08,Kolaka,Konawe,Darat,Elektronik,Hujan Lebat,Akhir Pekan,3,Terlambat
+07/12/2026 17:48:03,Konawe,Kolaka Timur,Darat,Makanan,Cerah,Hari Kerja,1,Tepat Waktu
+07/12/2026 18:10:44,Kolaka,Konawe Selatan,Darat,Elektronik,Hujan Ringan,Akhir Pekan,1,Terlambat
+07/12/2026 18:30:20,Kolaka Utara,Konawe Selatan,Darat,Makanan,Cerah,Hari Libur,2,Terlambat
+07/12/2026 18:46:43,Kolaka,Konawe,Darat,Paket Umum,Cerah,Hari Kerja,2,Tepat Waktu
+07/12/2026 19:59:54,Konawe Utara,Kolaka Timur,Darat,Elektronik,Hujan Ringan,Hari Kerja,2,Terlambat
+07/12/2026 20:17:20,Konawe Utara,Konawe Selatan,Darat,Paket Umum,Cerah,Akhir Pekan,1,Terlambat
+07/12/2026 20:57:43,Konawe,Kolaka Timur,Darat,Barang Berat,Hujan Ringan,Hari Libur,1,Terlambat
+07/12/2026 21:23:19,Konawe,Konawe Selatan,Darat,Paket Umum,Hujan Ringan,Hari Libur,2,Tepat Waktu
+08/12/2026 0:56:33,Konawe Utara,Konawe,Darat,Paket Umum,Hujan Lebat,Hari Libur,1,Terlambat
+08/12/2026 6:18:12,Kolaka,Konawe,Darat,Barang Berat,Cerah,Akhir Pekan,1,Terlambat
+08/12/2026 8:37:29,Konawe,Konawe Utara,Darat,Paket Umum,Hujan Lebat,Hari Kerja,2,Terlambat
+08/12/2026 9:24:29,Kendari,Konawe Selatan,Darat,Barang Berat,Hujan Lebat,Hari Kerja,3,Tepat Waktu
+08/12/2026 10:38:10,Kolaka Timur,Konawe Selatan,Darat,Makanan,Hujan Ringan,Akhir Pekan,4,Tepat Waktu
+08/12/2026 10:59:55,Kendari,Kolaka Utara,Darat,Barang Berat,Hujan Ringan,Akhir Pekan,1,Terlambat
+08/12/2026 11:30:28,Kendari,Kolaka Timur,Darat,Makanan,Hujan Ringan,Hari Kerja,2,Tepat Waktu
+08/12/2026 14:13:48,Kolaka Utara,Konawe,Darat,Barang Berat,Hujan Lebat,Hari Kerja,1,Terlambat
+08/12/2026 14:28:29,Konawe,Konawe Selatan,Darat,Makanan,Hujan Ringan,Hari Libur,4,Tepat Waktu
+08/12/2026 14:52:43,Kendari,Kolaka Utara,Darat,Elektronik,Cerah,Hari Libur,3,Tepat Waktu
+08/12/2026 14:59:30,Konawe,Konawe Utara,Darat,Barang Berat,Hujan Lebat,Hari Kerja,4,Tepat Waktu
+08/12/2026 16:35:49,Konawe Selatan,Konawe Utara,Darat,Barang Berat,Hujan Lebat,Akhir Pekan,2,Terlambat
+08/12/2026 17:08:00,Kendari,Konawe Selatan,Darat,Elektronik,Hujan Lebat,Hari Kerja,4,Tepat Waktu
+08/12/2026 18:18:18,Kolaka,Kolaka Utara,Darat,Elektronik,Hujan Lebat,Akhir Pekan,4,Terlambat
+08/12/2026 19:01:51,Kendari,Konawe,Darat,Paket Umum,Cerah,Hari Libur,1,Tepat Waktu
+08/12/2026 19:24:28,Konawe Selatan,Konawe Utara,Darat,Elektronik,Cerah,Akhir Pekan,3,Tepat Waktu
+08/12/2026 19:28:38,Konawe Utara,Konawe Selatan,Darat,Paket Umum,Hujan Ringan,Hari Kerja,2,Tepat Waktu
+08/12/2026 19:34:24,Kendari,Konawe Selatan,Darat,Elektronik,Hujan Ringan,Hari Kerja,3,Tepat Waktu
+08/12/2026 19:51:22,Kendari,Kolaka Utara,Darat,Paket Umum,Cerah,Hari Libur,2,Terlambat
+08/12/2026 20:12:39,Kolaka,Kolaka Timur,Darat,Elektronik,Hujan Ringan,Akhir Pekan,1,Terlambat
+08/12/2026 20:24:10,Konawe Utara,Kolaka Timur,Darat,Makanan,Hujan Lebat,Hari Libur,4,Terlambat
+08/12/2026 20:41:16,Kolaka Utara,Kendari,Darat,Elektronik,Hujan Ringan,Hari Libur,1,Terlambat
+08/12/2026 21:19:24,Kolaka Utara,Konawe,Darat,Makanan,Cerah,Hari Kerja,2,Tepat Waktu
+08/12/2026 21:51:52,Kolaka Timur,Konawe Utara,Darat,Paket Umum,Hujan Ringan,Hari Kerja,3,Tepat Waktu
+08/12/2026 22:38:15,Kolaka Timur,Kolaka Utara,Darat,Elektronik,Cerah,Akhir Pekan,3,Terlambat
+08/12/2026 22:44:20,Konawe Selatan,Kolaka Utara,Darat,Paket Umum,Cerah,Hari Libur,2,Terlambat
+09/12/2026 6:03:58,Kolaka Timur,Konawe Selatan,Darat,Paket Umum,Hujan Lebat,Akhir Pekan,2,Terlambat
+09/12/2026 6:52:14,Konawe Utara,Konawe Selatan,Darat,Barang Berat,Hujan Lebat,Akhir Pekan,1,Terlambat
+09/12/2026 8:43:03,Kendari,Kolaka Timur,Darat,Elektronik,Cerah,Akhir Pekan,3,Tepat Waktu
+09/12/2026 9:02:14,Konawe Utara,Kolaka,Darat,Barang Berat,Hujan Lebat,Akhir Pekan,3,Terlambat
+09/12/2026 9:12:57,Konawe,Konawe Selatan,Darat,Barang Berat,Hujan Ringan,Hari Kerja,4,Tepat Waktu
+09/12/2026 10:23:04,Konawe Selatan,Konawe Utara,Darat,Barang Berat,Cerah,Hari Kerja,1,Tepat Waktu
+09/12/2026 12:35:25,Kolaka Timur,Kolaka,Darat,Makanan,Cerah,Hari Libur,4,Tepat Waktu
+09/12/2026 14:15:21,Konawe Selatan,Konawe Utara,Darat,Makanan,Hujan Lebat,Hari Libur,4,Terlambat
+09/12/2026 14:19:35,Kolaka Timur,Kolaka Utara,Darat,Makanan,Hujan Ringan,Akhir Pekan,3,Terlambat
+09/12/2026 14:52:47,Konawe,Kolaka Timur,Darat,Makanan,Hujan Ringan,Hari Libur,2,Terlambat
+09/12/2026 16:25:17,Konawe Utara,Konawe,Darat,Paket Umum,Hujan Lebat,Akhir Pekan,3,Terlambat
+09/12/2026 16:42:29,Konawe Selatan,Konawe,Darat,Paket Umum,Cerah,Hari Kerja,3,Tepat Waktu
+09/12/2026 16:50:29,Konawe Utara,Konawe,Darat,Paket Umum,Hujan Ringan,Hari Kerja,1,Terlambat
+09/12/2026 16:58:10,Kolaka,Kolaka Utara,Darat,Paket Umum,Cerah,Hari Kerja,1,Tepat Waktu
+09/12/2026 18:08:15,Kolaka,Kolaka Utara,Darat,Barang Berat,Cerah,Hari Kerja,1,Tepat Waktu
+09/12/2026 18:20:18,Konawe Selatan,Konawe,Darat,Barang Berat,Hujan Lebat,Hari Kerja,1,Terlambat
+09/12/2026 18:51:52,Kolaka Utara,Konawe Selatan,Darat,Barang Berat,Hujan Ringan,Akhir Pekan,4,Terlambat
+09/12/2026 19:17:25,Kolaka Utara,Kendari,Darat,Elektronik,Hujan Lebat,Hari Libur,4,Terlambat
+09/12/2026 19:57:37,Kolaka Utara,Konawe,Darat,Barang Berat,Cerah,Hari Kerja,4,Tepat Waktu
+09/12/2026 20:10:46,Kolaka,Kolaka Timur,Darat,Elektronik,Cerah,Akhir Pekan,1,Tepat Waktu
+09/12/2026 20:13:56,Kolaka Timur,Kolaka Utara,Darat,Barang Berat,Hujan Ringan,Akhir Pekan,2,Terlambat
+09/12/2026 20:50:31,Konawe Utara,Kendari,Darat,Elektronik,Cerah,Akhir Pekan,3,Tepat Waktu
+09/12/2026 20:56:03,Kolaka Timur,Konawe Selatan,Darat,Barang Berat,Hujan Ringan,Hari Kerja,1,Tepat Waktu
+09/12/2026 21:09:21,Konawe Utara,Konawe Selatan,Darat,Makanan,Cerah,Hari Kerja,4,Tepat Waktu
+09/12/2026 21:40:01,Kolaka Utara,Kolaka,Darat,Elektronik,Hujan Ringan,Hari Libur,2,Terlambat
+09/12/2026 22:11:45,Konawe,Kendari,Darat,,,,,
