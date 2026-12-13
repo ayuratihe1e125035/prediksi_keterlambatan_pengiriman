@@ -1,0 +1,12 @@
+asal,tujuan,jalur_utama,jarak_km,jam_dasar
+Kendari,Konawe,Darat,55,1.5
+Konawe,Kolaka Timur,Darat,65,2.0
+Kolaka Timur,Kolaka,Darat,95,2.5
+Kendari,Konawe Selatan,Darat,60,1.8
+Konawe Selatan,Bombana,Darat,125,3.5
+Kolaka,Bombana,Darat,150,4.0
+Kolaka,Kolaka Utara,Darat,165,4.5
+Kendari,Muna,Keduanya,140,6.0
+Muna,Buton / Bau Bau,Darat,90,3.0
+Kendari,Buton / Bau Bau,Keduanya,230,10.0
+Buton / Bau Bau,Wakatobi,Keduanya,160,8.0
